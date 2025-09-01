@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GoldyPorter Tennis — Me vs AI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="hud">
+      <div class="highscore"><span>HIGH SCORE</span> <strong id="highScore">0</strong></div>
+      <div class="title">GoldyPorter Tennis — Me vs AI</div>
+      <div class="controls">
+        <button id="btnPause" title="Pause/Resume (P)">⏯</button>
+        <button id="btnReset" title="Reset (R)">↺</button>
+        <span class="hint">Move: W/S or ↑/↓</span>
+      </div>
+    </header>
+
+    <canvas id="game" width="900" height="540" aria-label="Tennis game canvas"></canvas>
+
+    <footer class="footer">
+      <p>Made for <span class="neon">goldyporter</span></p>
+    </footer>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
